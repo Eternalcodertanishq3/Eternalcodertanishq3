@@ -18,44 +18,44 @@
   <rect width="420" height="220" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2" />
   
   <!-- Stars -->
-  <circle cx="237" cy="211" r="0.7" fill="#818CF8" opacity="0.83" style="animation: pulse 2.9s ease-in-out infinite 2.9s" />
-<circle cx="123" cy="211" r="0.4" fill="#A5B4FC" opacity="0.63" style="animation: pulse 2.7s ease-in-out infinite 4.5s" />
-<circle cx="418" cy="153" r="0.8" fill="#F8FAFC" opacity="0.83" style="animation: pulse 4.1s ease-in-out infinite 0.7s" />
-<circle cx="317" cy="184" r="0.8" fill="#818CF8" opacity="0.43" style="animation: pulse 4.3s ease-in-out infinite 3.7s" />
-<circle cx="109" cy="24" r="1.1" fill="#A5B4FC" opacity="0.81" style="animation: pulse 2.6s ease-in-out infinite 3.7s" />
-<circle cx="13" cy="6" r="0.5" fill="#818CF8" opacity="0.54" style="animation: pulse 2.5s ease-in-out infinite 2.1s" />
-<circle cx="171" cy="31" r="1.2" fill="#38BDF8" opacity="0.52" style="animation: pulse 2.8s ease-in-out infinite 3.7s" />
-<circle cx="313" cy="64" r="0.7" fill="#F8FAFC" opacity="0.75" style="animation: pulse 2.3s ease-in-out infinite 0.0s" />
-<circle cx="1" cy="201" r="1.1" fill="#A5B4FC" opacity="0.84" style="animation: pulse 4.6s ease-in-out infinite 3.5s" />
-<circle cx="238" cy="186" r="1.1" fill="#38BDF8" opacity="0.63" style="animation: pulse 2.7s ease-in-out infinite 1.6s" />
-<circle cx="350" cy="93" r="1.2" fill="#F8FAFC" opacity="0.24" style="animation: pulse 3.0s ease-in-out infinite 1.0s" />
-<circle cx="158" cy="62" r="1.1" fill="#38BDF8" opacity="0.64" style="animation: pulse 4.8s ease-in-out infinite 1.7s" />
-<circle cx="86" cy="90" r="0.6" fill="#A5B4FC" opacity="0.48" style="animation: pulse 2.4s ease-in-out infinite 4.4s" />
-<circle cx="169" cy="50" r="1.0" fill="#38BDF8" opacity="0.62" style="animation: pulse 3.6s ease-in-out infinite 4.5s" />
-<circle cx="154" cy="138" r="0.7" fill="#38BDF8" opacity="0.77" style="animation: pulse 2.4s ease-in-out infinite 4.7s" />
-<circle cx="266" cy="100" r="0.5" fill="#38BDF8" opacity="0.74" style="animation: pulse 4.7s ease-in-out infinite 4.1s" />
-<circle cx="316" cy="55" r="0.9" fill="#A5B4FC" opacity="0.80" style="animation: pulse 3.5s ease-in-out infinite 4.7s" />
-<circle cx="17" cy="111" r="0.9" fill="#38BDF8" opacity="0.36" style="animation: pulse 4.6s ease-in-out infinite 2.2s" />
-<circle cx="144" cy="161" r="0.9" fill="#F8FAFC" opacity="0.58" style="animation: pulse 3.9s ease-in-out infinite 3.0s" />
-<circle cx="321" cy="120" r="0.5" fill="#38BDF8" opacity="0.56" style="animation: pulse 3.6s ease-in-out infinite 3.3s" />
-<circle cx="363" cy="19" r="0.5" fill="#38BDF8" opacity="0.22" style="animation: pulse 3.3s ease-in-out infinite 2.3s" />
-<circle cx="206" cy="127" r="0.5" fill="#F8FAFC" opacity="0.18" style="animation: pulse 3.3s ease-in-out infinite 0.6s" />
-<circle cx="235" cy="191" r="0.7" fill="#A5B4FC" opacity="0.84" style="animation: pulse 2.0s ease-in-out infinite 3.5s" />
+  <circle cx="337" cy="51" r="0.7" fill="#A5B4FC" opacity="0.20" style="animation: pulse 2.8s ease-in-out infinite 2.3s" />
+<circle cx="303" cy="96" r="0.5" fill="#A5B4FC" opacity="0.59" style="animation: pulse 4.3s ease-in-out infinite 2.1s" />
+<circle cx="45" cy="4" r="1.0" fill="#38BDF8" opacity="0.24" style="animation: pulse 4.6s ease-in-out infinite 4.9s" />
+<circle cx="268" cy="213" r="0.8" fill="#38BDF8" opacity="0.55" style="animation: pulse 4.1s ease-in-out infinite 4.1s" />
+<circle cx="104" cy="103" r="1.2" fill="#38BDF8" opacity="0.24" style="animation: pulse 4.6s ease-in-out infinite 3.2s" />
+<circle cx="20" cy="95" r="0.7" fill="#38BDF8" opacity="0.63" style="animation: pulse 2.8s ease-in-out infinite 1.5s" />
+<circle cx="257" cy="176" r="0.5" fill="#A5B4FC" opacity="0.84" style="animation: pulse 4.6s ease-in-out infinite 2.2s" />
+<circle cx="17" cy="43" r="0.9" fill="#818CF8" opacity="0.47" style="animation: pulse 2.9s ease-in-out infinite 0.9s" />
+<circle cx="317" cy="165" r="1.1" fill="#F8FAFC" opacity="0.46" style="animation: pulse 3.2s ease-in-out infinite 2.0s" />
+<circle cx="53" cy="11" r="0.6" fill="#A5B4FC" opacity="0.68" style="animation: pulse 2.3s ease-in-out infinite 3.8s" />
+<circle cx="295" cy="85" r="1.0" fill="#A5B4FC" opacity="0.28" style="animation: pulse 3.0s ease-in-out infinite 4.4s" />
+<circle cx="223" cy="167" r="0.9" fill="#F8FAFC" opacity="0.79" style="animation: pulse 4.1s ease-in-out infinite 4.5s" />
+<circle cx="240" cy="130" r="0.6" fill="#F8FAFC" opacity="0.21" style="animation: pulse 4.0s ease-in-out infinite 1.6s" />
+<circle cx="302" cy="24" r="0.7" fill="#A5B4FC" opacity="0.84" style="animation: pulse 4.4s ease-in-out infinite 0.0s" />
+<circle cx="146" cy="155" r="0.5" fill="#818CF8" opacity="0.41" style="animation: pulse 4.6s ease-in-out infinite 1.0s" />
+<circle cx="343" cy="173" r="0.7" fill="#818CF8" opacity="0.83" style="animation: pulse 3.1s ease-in-out infinite 1.8s" />
+<circle cx="227" cy="66" r="0.8" fill="#F8FAFC" opacity="0.38" style="animation: pulse 3.3s ease-in-out infinite 1.7s" />
+<circle cx="269" cy="85" r="1.2" fill="#818CF8" opacity="0.65" style="animation: pulse 2.9s ease-in-out infinite 1.4s" />
+<circle cx="260" cy="110" r="0.7" fill="#38BDF8" opacity="0.53" style="animation: pulse 4.0s ease-in-out infinite 3.2s" />
+<circle cx="323" cy="82" r="0.9" fill="#F8FAFC" opacity="0.37" style="animation: pulse 2.8s ease-in-out infinite 4.7s" />
+<circle cx="96" cy="131" r="1.0" fill="#818CF8" opacity="0.77" style="animation: pulse 4.8s ease-in-out infinite 0.4s" />
+<circle cx="66" cy="148" r="0.9" fill="#818CF8" opacity="0.29" style="animation: pulse 2.4s ease-in-out infinite 0.1s" />
+<circle cx="140" cy="33" r="1.1" fill="#818CF8" opacity="0.41" style="animation: pulse 4.8s ease-in-out infinite 1.3s" />
 
 
   <!-- Header -->
-  <text x="24" y="40" fill="#38BDF8" font-size="18" font-weight="700" class="font-sans">🌐 Hyper-MCP</text>
+  <text x="24" y="40" fill="#38BDF8" font-size="18" font-weight="700" class="font-sans">🌐 applygenie-mcp</text>
   <line x1="24" y1="54" x2="396" y2="54" stroke="#1E293B" stroke-width="1" stroke-opacity="0.4" />
 
   <!-- Description -->
-  <text x="24" y="82" fill="#94A3B8" font-size="14.5" class="font-sans">Local Model Context Protocol (MCP) gateway with</text>
-<text x="24" y="104" fill="#94A3B8" font-size="14.5" class="font-sans">tool discovery, schema locks, secret scrubbing,</text>
+  <text x="24" y="82" fill="#94A3B8" font-size="14.5" class="font-sans">🧞‍♂️ AI-powered Model Context Protocol (MCP)</text>
+<text x="24" y="104" fill="#94A3B8" font-size="14.5" class="font-sans">server for autonomous desktop control,</text>
 
 
   <!-- Commit message -->
   
     <text x="24" y="152" fill="#64748B" font-size="13" font-weight="700" class="font-mono">Commit:</text>
-    <text x="85" y="152" fill="#C084FC" font-size="13" class="font-mono">feat: initial commit for Hyper-MC...</text>
+    <text x="85" y="152" fill="#C084FC" font-size="13" class="font-mono">feat: v0.3.0 - 10x enhancement: d...</text>
     
 
   <!-- Footer Divider -->
@@ -63,9 +63,9 @@
 
   <!-- Footer -->
   
-    <circle cx="28" cy="186" r="4.5" fill="#3178c6" />
-    <text x="38" y="190" fill="#94A3B8" font-size="13.5" class="font-sans">TypeScript</text>
-    <text x="210" y="190" fill="#64748B" font-size="12" class="font-mono" text-anchor="middle">⏱ 29d ago</text>
-    <text x="396" y="190" fill="#64748B" font-size="13.5" class="font-mono" text-anchor="end">★ 0</text>
+    <circle cx="28" cy="186" r="4.5" fill="#3572A5" />
+    <text x="38" y="190" fill="#94A3B8" font-size="13.5" class="font-sans">Python</text>
+    <text x="210" y="190" fill="#64748B" font-size="12" class="font-mono" text-anchor="middle">⏱ 5d ago</text>
+    <text x="396" y="190" fill="#64748B" font-size="13.5" class="font-mono" text-anchor="end">★ 1</text>
     
 </svg>
