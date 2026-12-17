@@ -44,36 +44,36 @@
   <rect width="410" height="280" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2" />
   
   <!-- Stars -->
-  <circle cx="165" cy="155" r="1.0" fill="#818CF8" opacity="0.53" style="animation: pulse 2.5s ease-in-out infinite 4.9s" />
-<circle cx="212" cy="270" r="0.6" fill="#38BDF8" opacity="0.31" style="animation: pulse 2.0s ease-in-out infinite 1.1s" />
-<circle cx="57" cy="86" r="0.8" fill="#A5B4FC" opacity="0.55" style="animation: pulse 3.4s ease-in-out infinite 3.9s" />
-<circle cx="230" cy="50" r="0.6" fill="#A5B4FC" opacity="0.31" style="animation: pulse 3.5s ease-in-out infinite 3.9s" />
-<circle cx="244" cy="124" r="0.8" fill="#818CF8" opacity="0.82" style="animation: pulse 2.6s ease-in-out infinite 2.8s" />
-<circle cx="96" cy="174" r="0.6" fill="#38BDF8" opacity="0.46" style="animation: pulse 3.0s ease-in-out infinite 1.4s" />
-<circle cx="195" cy="102" r="1.2" fill="#F8FAFC" opacity="0.78" style="animation: pulse 2.9s ease-in-out infinite 2.3s" />
-<circle cx="1" cy="255" r="0.4" fill="#A5B4FC" opacity="0.78" style="animation: pulse 2.8s ease-in-out infinite 0.5s" />
-<circle cx="361" cy="34" r="0.8" fill="#A5B4FC" opacity="0.82" style="animation: pulse 4.3s ease-in-out infinite 2.8s" />
-<circle cx="121" cy="147" r="0.9" fill="#818CF8" opacity="0.47" style="animation: pulse 2.9s ease-in-out infinite 2.8s" />
-<circle cx="358" cy="230" r="0.7" fill="#818CF8" opacity="0.56" style="animation: pulse 2.8s ease-in-out infinite 1.6s" />
-<circle cx="183" cy="187" r="1.1" fill="#A5B4FC" opacity="0.83" style="animation: pulse 2.5s ease-in-out infinite 3.5s" />
-<circle cx="2" cy="236" r="0.9" fill="#38BDF8" opacity="0.58" style="animation: pulse 3.9s ease-in-out infinite 4.8s" />
-<circle cx="233" cy="103" r="1.0" fill="#A5B4FC" opacity="0.75" style="animation: pulse 4.1s ease-in-out infinite 1.9s" />
-<circle cx="384" cy="146" r="0.8" fill="#A5B4FC" opacity="0.52" style="animation: pulse 4.5s ease-in-out infinite 4.7s" />
-<circle cx="92" cy="178" r="1.0" fill="#A5B4FC" opacity="0.39" style="animation: pulse 3.1s ease-in-out infinite 4.5s" />
-<circle cx="216" cy="219" r="0.5" fill="#F8FAFC" opacity="0.45" style="animation: pulse 2.1s ease-in-out infinite 2.9s" />
-<circle cx="340" cy="192" r="0.5" fill="#F8FAFC" opacity="0.59" style="animation: pulse 2.2s ease-in-out infinite 2.6s" />
-<circle cx="5" cy="100" r="0.6" fill="#38BDF8" opacity="0.53" style="animation: pulse 4.2s ease-in-out infinite 1.8s" />
-<circle cx="406" cy="159" r="0.8" fill="#38BDF8" opacity="0.48" style="animation: pulse 3.7s ease-in-out infinite 3.9s" />
-<circle cx="99" cy="131" r="0.9" fill="#A5B4FC" opacity="0.75" style="animation: pulse 3.2s ease-in-out infinite 4.5s" />
-<circle cx="35" cy="209" r="0.4" fill="#A5B4FC" opacity="0.66" style="animation: pulse 2.4s ease-in-out infinite 3.8s" />
-<circle cx="137" cy="82" r="0.9" fill="#818CF8" opacity="0.26" style="animation: pulse 2.4s ease-in-out infinite 2.8s" />
-<circle cx="217" cy="138" r="0.6" fill="#F8FAFC" opacity="0.69" style="animation: pulse 2.1s ease-in-out infinite 1.4s" />
-<circle cx="375" cy="86" r="0.4" fill="#818CF8" opacity="0.59" style="animation: pulse 3.5s ease-in-out infinite 1.0s" />
-<circle cx="166" cy="215" r="0.9" fill="#F8FAFC" opacity="0.41" style="animation: pulse 4.1s ease-in-out infinite 4.1s" />
-<circle cx="166" cy="54" r="1.0" fill="#818CF8" opacity="0.54" style="animation: pulse 2.8s ease-in-out infinite 1.8s" />
-<circle cx="148" cy="123" r="1.0" fill="#818CF8" opacity="0.57" style="animation: pulse 2.3s ease-in-out infinite 0.1s" />
-<circle cx="74" cy="145" r="1.1" fill="#F8FAFC" opacity="0.33" style="animation: pulse 4.1s ease-in-out infinite 4.5s" />
-<circle cx="161" cy="174" r="0.8" fill="#818CF8" opacity="0.20" style="animation: pulse 3.1s ease-in-out infinite 3.3s" />
+  <circle cx="303" cy="112" r="0.6" fill="#818CF8" opacity="0.50" style="animation: pulse 2.1s ease-in-out infinite 1.2s" />
+<circle cx="313" cy="49" r="0.7" fill="#F8FAFC" opacity="0.83" style="animation: pulse 4.3s ease-in-out infinite 1.0s" />
+<circle cx="150" cy="265" r="0.8" fill="#818CF8" opacity="0.27" style="animation: pulse 4.0s ease-in-out infinite 2.3s" />
+<circle cx="379" cy="9" r="0.5" fill="#818CF8" opacity="0.64" style="animation: pulse 2.1s ease-in-out infinite 1.2s" />
+<circle cx="165" cy="189" r="1.0" fill="#38BDF8" opacity="0.44" style="animation: pulse 2.2s ease-in-out infinite 2.7s" />
+<circle cx="292" cy="47" r="0.9" fill="#38BDF8" opacity="0.35" style="animation: pulse 3.5s ease-in-out infinite 3.5s" />
+<circle cx="5" cy="3" r="0.8" fill="#38BDF8" opacity="0.29" style="animation: pulse 4.0s ease-in-out infinite 3.8s" />
+<circle cx="25" cy="136" r="1.2" fill="#818CF8" opacity="0.16" style="animation: pulse 4.5s ease-in-out infinite 2.2s" />
+<circle cx="347" cy="250" r="0.9" fill="#818CF8" opacity="0.84" style="animation: pulse 3.0s ease-in-out infinite 1.3s" />
+<circle cx="359" cy="145" r="0.4" fill="#A5B4FC" opacity="0.69" style="animation: pulse 3.9s ease-in-out infinite 3.0s" />
+<circle cx="297" cy="230" r="0.9" fill="#818CF8" opacity="0.27" style="animation: pulse 2.3s ease-in-out infinite 2.2s" />
+<circle cx="50" cy="133" r="0.5" fill="#A5B4FC" opacity="0.15" style="animation: pulse 3.8s ease-in-out infinite 2.3s" />
+<circle cx="122" cy="69" r="1.2" fill="#38BDF8" opacity="0.73" style="animation: pulse 3.5s ease-in-out infinite 0.3s" />
+<circle cx="264" cy="76" r="0.9" fill="#38BDF8" opacity="0.71" style="animation: pulse 4.4s ease-in-out infinite 2.2s" />
+<circle cx="172" cy="25" r="0.4" fill="#F8FAFC" opacity="0.22" style="animation: pulse 2.6s ease-in-out infinite 1.0s" />
+<circle cx="67" cy="16" r="1.2" fill="#38BDF8" opacity="0.16" style="animation: pulse 4.8s ease-in-out infinite 2.0s" />
+<circle cx="255" cy="48" r="0.9" fill="#A5B4FC" opacity="0.30" style="animation: pulse 3.5s ease-in-out infinite 4.8s" />
+<circle cx="407" cy="122" r="1.1" fill="#38BDF8" opacity="0.62" style="animation: pulse 4.8s ease-in-out infinite 5.0s" />
+<circle cx="352" cy="237" r="1.0" fill="#38BDF8" opacity="0.22" style="animation: pulse 2.9s ease-in-out infinite 3.0s" />
+<circle cx="147" cy="53" r="1.2" fill="#38BDF8" opacity="0.21" style="animation: pulse 4.7s ease-in-out infinite 0.2s" />
+<circle cx="239" cy="151" r="0.6" fill="#A5B4FC" opacity="0.52" style="animation: pulse 4.6s ease-in-out infinite 3.9s" />
+<circle cx="383" cy="89" r="1.0" fill="#818CF8" opacity="0.17" style="animation: pulse 5.0s ease-in-out infinite 4.2s" />
+<circle cx="204" cy="137" r="0.7" fill="#38BDF8" opacity="0.32" style="animation: pulse 2.8s ease-in-out infinite 1.4s" />
+<circle cx="21" cy="218" r="0.8" fill="#818CF8" opacity="0.27" style="animation: pulse 4.4s ease-in-out infinite 0.5s" />
+<circle cx="55" cy="13" r="0.6" fill="#F8FAFC" opacity="0.80" style="animation: pulse 2.9s ease-in-out infinite 0.8s" />
+<circle cx="366" cy="64" r="1.0" fill="#F8FAFC" opacity="0.45" style="animation: pulse 3.1s ease-in-out infinite 4.6s" />
+<circle cx="340" cy="278" r="0.9" fill="#38BDF8" opacity="0.24" style="animation: pulse 2.9s ease-in-out infinite 0.5s" />
+<circle cx="4" cy="266" r="0.7" fill="#F8FAFC" opacity="0.68" style="animation: pulse 2.2s ease-in-out infinite 1.6s" />
+<circle cx="116" cy="263" r="1.2" fill="#F8FAFC" opacity="0.41" style="animation: pulse 3.8s ease-in-out infinite 4.0s" />
+<circle cx="375" cy="53" r="0.5" fill="#F8FAFC" opacity="0.69" style="animation: pulse 2.8s ease-in-out infinite 3.4s" />
 
 
   <!-- Title -->
@@ -94,7 +94,7 @@
 
   <!-- Center planet in the gauge -->
   <circle cx="135" cy="145" r="18" fill="#1E1B4B" stroke="#818CF8" stroke-width="1"/>
-  <text x="135" y="150" text-anchor="middle" fill="#38BDF8" font-size="12" font-weight="900" class="font-mono">162d</text>
+  <text x="135" y="150" text-anchor="middle" fill="#38BDF8" font-size="12" font-weight="900" class="font-mono">163d</text>
 
   <!-- Small rotating planet on the outer orbit -->
   <g class="planet-rot" style="animation: spin-cw 20s linear infinite;">
@@ -105,20 +105,20 @@
   <g transform="translate(250, 75)" class="font-sans">
     <!-- Stat 1: Total -->
     <circle cx="0" cy="5" r="5" fill="#38BDF8" filter="url(#neonCyan)" />
-    <text x="16" y="8" class="font-mono stat-val" font-size="17">1271</text>
+    <text x="16" y="8" class="font-mono stat-val" font-size="17">1277</text>
     <text x="16" y="24" class="stat-lbl">TOTAL COMMITS</text>
 
     <!-- Stat 2: Longest -->
     <g transform="translate(0, 52)">
       <circle cx="0" cy="5" r="5" fill="#818CF8" filter="url(#neonPurple)" />
-      <text x="16" y="8" class="font-mono stat-val" font-size="17">162 DAYS</text>
+      <text x="16" y="8" class="font-mono stat-val" font-size="17">163 DAYS</text>
       <text x="16" y="24" class="stat-lbl">LONGEST STREAK</text>
     </g>
 
     <!-- Stat 3: Current -->
     <g transform="translate(0, 104)">
       <circle cx="0" cy="5" r="5" fill="#C084FC" filter="url(#neonPink)" />
-      <text x="16" y="8" class="font-mono stat-val" font-size="17">162 DAYS</text>
+      <text x="16" y="8" class="font-mono stat-val" font-size="17">163 DAYS</text>
       <text x="16" y="24" class="stat-lbl">CURRENT STREAK</text>
     </g>
   </g>
