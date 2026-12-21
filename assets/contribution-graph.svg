@@ -49,56 +49,56 @@
   <rect width="850" height="300" rx="12" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.2" />
   
   <!-- Stars -->
-  <circle cx="827" cy="244" r="0.5" fill="#A5B4FC" opacity="0.56" style="animation: pulse 3.3s ease-in-out infinite 4.0s" />
-<circle cx="109" cy="16" r="0.5" fill="#38BDF8" opacity="0.15" style="animation: pulse 2.5s ease-in-out infinite 2.4s" />
-<circle cx="565" cy="260" r="0.4" fill="#A5B4FC" opacity="0.61" style="animation: pulse 3.4s ease-in-out infinite 1.4s" />
-<circle cx="468" cy="42" r="0.4" fill="#818CF8" opacity="0.68" style="animation: pulse 3.8s ease-in-out infinite 3.3s" />
-<circle cx="735" cy="19" r="0.5" fill="#A5B4FC" opacity="0.45" style="animation: pulse 4.8s ease-in-out infinite 3.7s" />
-<circle cx="141" cy="215" r="0.7" fill="#F8FAFC" opacity="0.31" style="animation: pulse 4.1s ease-in-out infinite 2.9s" />
-<circle cx="539" cy="36" r="0.6" fill="#F8FAFC" opacity="0.30" style="animation: pulse 3.2s ease-in-out infinite 3.4s" />
-<circle cx="282" cy="278" r="0.8" fill="#A5B4FC" opacity="0.57" style="animation: pulse 4.8s ease-in-out infinite 3.3s" />
-<circle cx="547" cy="285" r="1.1" fill="#818CF8" opacity="0.45" style="animation: pulse 2.4s ease-in-out infinite 0.1s" />
-<circle cx="466" cy="206" r="1.0" fill="#38BDF8" opacity="0.38" style="animation: pulse 3.2s ease-in-out infinite 4.3s" />
-<circle cx="452" cy="297" r="1.0" fill="#818CF8" opacity="0.55" style="animation: pulse 3.1s ease-in-out infinite 0.7s" />
-<circle cx="103" cy="261" r="0.6" fill="#38BDF8" opacity="0.79" style="animation: pulse 3.8s ease-in-out infinite 2.2s" />
-<circle cx="612" cy="297" r="0.6" fill="#38BDF8" opacity="0.17" style="animation: pulse 3.0s ease-in-out infinite 0.8s" />
-<circle cx="435" cy="136" r="0.9" fill="#F8FAFC" opacity="0.37" style="animation: pulse 3.3s ease-in-out infinite 0.6s" />
-<circle cx="434" cy="40" r="1.0" fill="#38BDF8" opacity="0.21" style="animation: pulse 4.5s ease-in-out infinite 3.1s" />
-<circle cx="63" cy="1" r="1.1" fill="#F8FAFC" opacity="0.44" style="animation: pulse 4.1s ease-in-out infinite 2.5s" />
-<circle cx="478" cy="23" r="1.1" fill="#818CF8" opacity="0.60" style="animation: pulse 3.3s ease-in-out infinite 3.3s" />
-<circle cx="272" cy="180" r="0.6" fill="#38BDF8" opacity="0.48" style="animation: pulse 3.4s ease-in-out infinite 0.4s" />
-<circle cx="455" cy="56" r="0.7" fill="#818CF8" opacity="0.37" style="animation: pulse 2.1s ease-in-out infinite 2.9s" />
-<circle cx="752" cy="272" r="1.1" fill="#818CF8" opacity="0.64" style="animation: pulse 2.2s ease-in-out infinite 4.8s" />
-<circle cx="765" cy="66" r="1.0" fill="#818CF8" opacity="0.38" style="animation: pulse 2.5s ease-in-out infinite 1.2s" />
-<circle cx="66" cy="261" r="0.8" fill="#F8FAFC" opacity="0.36" style="animation: pulse 4.3s ease-in-out infinite 2.5s" />
-<circle cx="490" cy="206" r="0.5" fill="#F8FAFC" opacity="0.42" style="animation: pulse 4.4s ease-in-out infinite 4.3s" />
-<circle cx="428" cy="126" r="0.8" fill="#38BDF8" opacity="0.44" style="animation: pulse 3.8s ease-in-out infinite 2.9s" />
-<circle cx="550" cy="154" r="0.9" fill="#F8FAFC" opacity="0.75" style="animation: pulse 3.1s ease-in-out infinite 0.7s" />
-<circle cx="409" cy="17" r="0.4" fill="#818CF8" opacity="0.62" style="animation: pulse 2.8s ease-in-out infinite 1.1s" />
-<circle cx="281" cy="89" r="0.5" fill="#A5B4FC" opacity="0.27" style="animation: pulse 3.0s ease-in-out infinite 1.9s" />
-<circle cx="547" cy="106" r="0.6" fill="#A5B4FC" opacity="0.60" style="animation: pulse 2.1s ease-in-out infinite 4.4s" />
-<circle cx="415" cy="17" r="0.9" fill="#F8FAFC" opacity="0.80" style="animation: pulse 3.2s ease-in-out infinite 1.8s" />
-<circle cx="119" cy="64" r="0.7" fill="#38BDF8" opacity="0.37" style="animation: pulse 2.1s ease-in-out infinite 0.7s" />
-<circle cx="7" cy="2" r="1.0" fill="#818CF8" opacity="0.51" style="animation: pulse 4.8s ease-in-out infinite 4.6s" />
-<circle cx="721" cy="274" r="1.0" fill="#A5B4FC" opacity="0.41" style="animation: pulse 2.1s ease-in-out infinite 1.0s" />
-<circle cx="625" cy="5" r="0.5" fill="#A5B4FC" opacity="0.74" style="animation: pulse 3.8s ease-in-out infinite 3.9s" />
-<circle cx="355" cy="51" r="0.5" fill="#38BDF8" opacity="0.35" style="animation: pulse 3.9s ease-in-out infinite 2.3s" />
-<circle cx="668" cy="225" r="1.2" fill="#F8FAFC" opacity="0.68" style="animation: pulse 2.2s ease-in-out infinite 2.9s" />
-<circle cx="323" cy="111" r="0.8" fill="#A5B4FC" opacity="0.57" style="animation: pulse 5.0s ease-in-out infinite 1.3s" />
-<circle cx="606" cy="235" r="0.5" fill="#38BDF8" opacity="0.77" style="animation: pulse 2.9s ease-in-out infinite 0.3s" />
-<circle cx="846" cy="146" r="0.6" fill="#38BDF8" opacity="0.19" style="animation: pulse 2.4s ease-in-out infinite 0.5s" />
-<circle cx="198" cy="16" r="1.1" fill="#F8FAFC" opacity="0.75" style="animation: pulse 2.9s ease-in-out infinite 0.8s" />
-<circle cx="722" cy="230" r="0.9" fill="#38BDF8" opacity="0.82" style="animation: pulse 4.6s ease-in-out infinite 0.3s" />
-<circle cx="64" cy="119" r="1.1" fill="#818CF8" opacity="0.40" style="animation: pulse 2.6s ease-in-out infinite 1.8s" />
-<circle cx="90" cy="10" r="0.4" fill="#F8FAFC" opacity="0.19" style="animation: pulse 5.0s ease-in-out infinite 3.0s" />
-<circle cx="716" cy="259" r="0.9" fill="#F8FAFC" opacity="0.84" style="animation: pulse 3.2s ease-in-out infinite 0.3s" />
-<circle cx="146" cy="275" r="0.4" fill="#38BDF8" opacity="0.71" style="animation: pulse 3.8s ease-in-out infinite 1.6s" />
-<circle cx="272" cy="185" r="0.6" fill="#F8FAFC" opacity="0.35" style="animation: pulse 3.5s ease-in-out infinite 1.0s" />
-<circle cx="728" cy="4" r="0.5" fill="#38BDF8" opacity="0.27" style="animation: pulse 3.1s ease-in-out infinite 4.9s" />
-<circle cx="672" cy="135" r="0.8" fill="#F8FAFC" opacity="0.49" style="animation: pulse 3.3s ease-in-out infinite 3.7s" />
-<circle cx="818" cy="262" r="1.1" fill="#A5B4FC" opacity="0.59" style="animation: pulse 3.5s ease-in-out infinite 0.7s" />
-<circle cx="653" cy="270" r="0.9" fill="#818CF8" opacity="0.41" style="animation: pulse 4.0s ease-in-out infinite 0.1s" />
-<circle cx="745" cy="110" r="0.8" fill="#818CF8" opacity="0.57" style="animation: pulse 2.8s ease-in-out infinite 3.3s" />
+  <circle cx="662" cy="174" r="0.8" fill="#A5B4FC" opacity="0.68" style="animation: pulse 2.3s ease-in-out infinite 4.3s" />
+<circle cx="390" cy="211" r="1.0" fill="#38BDF8" opacity="0.80" style="animation: pulse 3.6s ease-in-out infinite 4.6s" />
+<circle cx="307" cy="3" r="0.5" fill="#A5B4FC" opacity="0.73" style="animation: pulse 3.0s ease-in-out infinite 3.5s" />
+<circle cx="407" cy="146" r="0.6" fill="#F8FAFC" opacity="0.30" style="animation: pulse 3.8s ease-in-out infinite 3.6s" />
+<circle cx="670" cy="169" r="1.0" fill="#F8FAFC" opacity="0.53" style="animation: pulse 3.7s ease-in-out infinite 0.2s" />
+<circle cx="826" cy="231" r="0.6" fill="#38BDF8" opacity="0.18" style="animation: pulse 2.7s ease-in-out infinite 4.2s" />
+<circle cx="327" cy="102" r="0.5" fill="#F8FAFC" opacity="0.60" style="animation: pulse 3.9s ease-in-out infinite 4.9s" />
+<circle cx="650" cy="201" r="0.9" fill="#818CF8" opacity="0.67" style="animation: pulse 4.8s ease-in-out infinite 2.2s" />
+<circle cx="620" cy="266" r="0.5" fill="#F8FAFC" opacity="0.30" style="animation: pulse 3.6s ease-in-out infinite 3.4s" />
+<circle cx="22" cy="159" r="1.0" fill="#F8FAFC" opacity="0.33" style="animation: pulse 4.0s ease-in-out infinite 3.4s" />
+<circle cx="214" cy="267" r="1.1" fill="#F8FAFC" opacity="0.17" style="animation: pulse 2.9s ease-in-out infinite 3.4s" />
+<circle cx="178" cy="237" r="1.2" fill="#38BDF8" opacity="0.50" style="animation: pulse 3.5s ease-in-out infinite 2.8s" />
+<circle cx="106" cy="106" r="0.6" fill="#818CF8" opacity="0.22" style="animation: pulse 3.1s ease-in-out infinite 4.7s" />
+<circle cx="318" cy="210" r="0.7" fill="#38BDF8" opacity="0.36" style="animation: pulse 3.3s ease-in-out infinite 1.3s" />
+<circle cx="159" cy="288" r="0.7" fill="#38BDF8" opacity="0.62" style="animation: pulse 3.7s ease-in-out infinite 1.4s" />
+<circle cx="708" cy="233" r="0.4" fill="#818CF8" opacity="0.62" style="animation: pulse 2.7s ease-in-out infinite 3.3s" />
+<circle cx="105" cy="177" r="0.8" fill="#A5B4FC" opacity="0.34" style="animation: pulse 3.5s ease-in-out infinite 3.9s" />
+<circle cx="65" cy="115" r="0.8" fill="#38BDF8" opacity="0.20" style="animation: pulse 3.4s ease-in-out infinite 4.4s" />
+<circle cx="197" cy="223" r="0.6" fill="#818CF8" opacity="0.73" style="animation: pulse 4.2s ease-in-out infinite 0.8s" />
+<circle cx="333" cy="178" r="0.5" fill="#F8FAFC" opacity="0.28" style="animation: pulse 2.2s ease-in-out infinite 1.6s" />
+<circle cx="255" cy="104" r="0.7" fill="#38BDF8" opacity="0.62" style="animation: pulse 2.0s ease-in-out infinite 1.9s" />
+<circle cx="740" cy="101" r="0.9" fill="#A5B4FC" opacity="0.75" style="animation: pulse 2.1s ease-in-out infinite 0.3s" />
+<circle cx="311" cy="193" r="0.9" fill="#38BDF8" opacity="0.66" style="animation: pulse 2.0s ease-in-out infinite 3.7s" />
+<circle cx="306" cy="209" r="0.5" fill="#38BDF8" opacity="0.71" style="animation: pulse 2.2s ease-in-out infinite 2.6s" />
+<circle cx="416" cy="35" r="0.7" fill="#38BDF8" opacity="0.30" style="animation: pulse 4.1s ease-in-out infinite 1.3s" />
+<circle cx="83" cy="74" r="0.7" fill="#818CF8" opacity="0.79" style="animation: pulse 2.4s ease-in-out infinite 3.6s" />
+<circle cx="551" cy="92" r="1.0" fill="#A5B4FC" opacity="0.36" style="animation: pulse 2.7s ease-in-out infinite 0.8s" />
+<circle cx="91" cy="68" r="0.9" fill="#818CF8" opacity="0.38" style="animation: pulse 2.8s ease-in-out infinite 4.5s" />
+<circle cx="688" cy="176" r="0.6" fill="#A5B4FC" opacity="0.21" style="animation: pulse 4.8s ease-in-out infinite 4.0s" />
+<circle cx="128" cy="105" r="1.1" fill="#F8FAFC" opacity="0.42" style="animation: pulse 3.6s ease-in-out infinite 2.6s" />
+<circle cx="765" cy="233" r="0.6" fill="#38BDF8" opacity="0.17" style="animation: pulse 4.2s ease-in-out infinite 0.2s" />
+<circle cx="747" cy="9" r="1.1" fill="#38BDF8" opacity="0.73" style="animation: pulse 3.4s ease-in-out infinite 1.8s" />
+<circle cx="255" cy="204" r="0.7" fill="#38BDF8" opacity="0.45" style="animation: pulse 2.9s ease-in-out infinite 2.1s" />
+<circle cx="155" cy="136" r="1.1" fill="#F8FAFC" opacity="0.21" style="animation: pulse 2.6s ease-in-out infinite 4.7s" />
+<circle cx="546" cy="233" r="0.9" fill="#38BDF8" opacity="0.84" style="animation: pulse 4.4s ease-in-out infinite 2.7s" />
+<circle cx="779" cy="223" r="1.0" fill="#818CF8" opacity="0.55" style="animation: pulse 2.5s ease-in-out infinite 2.5s" />
+<circle cx="6" cy="24" r="0.9" fill="#F8FAFC" opacity="0.43" style="animation: pulse 2.0s ease-in-out infinite 3.9s" />
+<circle cx="155" cy="271" r="0.7" fill="#F8FAFC" opacity="0.21" style="animation: pulse 4.3s ease-in-out infinite 2.7s" />
+<circle cx="43" cy="217" r="0.8" fill="#A5B4FC" opacity="0.41" style="animation: pulse 3.1s ease-in-out infinite 1.4s" />
+<circle cx="426" cy="291" r="0.5" fill="#A5B4FC" opacity="0.29" style="animation: pulse 4.7s ease-in-out infinite 1.8s" />
+<circle cx="206" cy="97" r="1.0" fill="#F8FAFC" opacity="0.15" style="animation: pulse 4.1s ease-in-out infinite 1.1s" />
+<circle cx="71" cy="281" r="1.1" fill="#F8FAFC" opacity="0.16" style="animation: pulse 4.5s ease-in-out infinite 3.7s" />
+<circle cx="106" cy="102" r="1.0" fill="#38BDF8" opacity="0.25" style="animation: pulse 4.6s ease-in-out infinite 3.7s" />
+<circle cx="715" cy="46" r="0.4" fill="#818CF8" opacity="0.42" style="animation: pulse 5.0s ease-in-out infinite 4.9s" />
+<circle cx="695" cy="28" r="1.1" fill="#A5B4FC" opacity="0.42" style="animation: pulse 2.7s ease-in-out infinite 0.7s" />
+<circle cx="840" cy="109" r="0.8" fill="#38BDF8" opacity="0.74" style="animation: pulse 3.0s ease-in-out infinite 4.0s" />
+<circle cx="236" cy="227" r="0.5" fill="#A5B4FC" opacity="0.46" style="animation: pulse 2.6s ease-in-out infinite 4.9s" />
+<circle cx="221" cy="73" r="0.6" fill="#F8FAFC" opacity="0.69" style="animation: pulse 3.4s ease-in-out infinite 2.1s" />
+<circle cx="316" cy="40" r="0.7" fill="#A5B4FC" opacity="0.29" style="animation: pulse 2.4s ease-in-out infinite 2.2s" />
+<circle cx="787" cy="118" r="1.0" fill="#A5B4FC" opacity="0.69" style="animation: pulse 4.8s ease-in-out infinite 3.7s" />
 
 
   <!-- Header -->
@@ -124,105 +124,105 @@
   
 
   <!-- Area under curve -->
-  <path d="M 65 200 L 65 158 L 89.82758620689656 158 L 114.65517241379311 158 L 139.48275862068965 172 L 164.31034482758622 172 L 189.13793103448276 172 L 213.9655172413793 172 L 238.79310344827587 158 L 263.62068965517244 158 L 288.44827586206895 186 L 313.2758620689655 186 L 338.1034482758621 186 L 362.9310344827586 186 L 387.7586206896552 172 L 412.58620689655174 144 L 437.41379310344826 130 L 462.2413793103448 186 L 487.0689655172414 172 L 511.8965517241379 130 L 536.7241379310344 186 L 561.551724137931 186 L 586.3793103448276 172 L 611.2068965517242 186 L 636.0344827586207 144 L 660.8620689655172 186 L 685.6896551724138 158 L 710.5172413793103 60 L 735.3448275862069 158 L 760.1724137931035 144 L 785 158 L 785 200 Z" fill="url(#areaGrad)" />
+  <path d="M 65 200 L 65 158 L 89.82758620689656 158 L 114.65517241379311 172 L 139.48275862068965 172 L 164.31034482758622 172 L 189.13793103448276 172 L 213.9655172413793 158 L 238.79310344827587 158 L 263.62068965517244 186 L 288.44827586206895 186 L 313.2758620689655 186 L 338.1034482758621 186 L 362.9310344827586 172 L 387.7586206896552 144 L 412.58620689655174 130 L 437.41379310344826 186 L 462.2413793103448 172 L 487.0689655172414 130 L 511.8965517241379 186 L 536.7241379310344 186 L 561.551724137931 172 L 586.3793103448276 186 L 611.2068965517242 144 L 636.0344827586207 186 L 660.8620689655172 158 L 685.6896551724138 60 L 710.5172413793103 158 L 735.3448275862069 144 L 760.1724137931035 144 L 785 200 L 785 200 Z" fill="url(#areaGrad)" />
 
   <line x1="65" y1="200" x2="785" y2="200" stroke="#1E293B" stroke-width="1.2" />
   <circle cx="65" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="65" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">21</text>
+<text x="65" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">22</text>
 <circle cx="89.82758620689656" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="89.82758620689656" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">22</text>
+<text x="89.82758620689656" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">23</text>
 <circle cx="114.65517241379311" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="114.65517241379311" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">23</text>
+<text x="114.65517241379311" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">24</text>
 <circle cx="139.48275862068965" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="139.48275862068965" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">24</text>
+<text x="139.48275862068965" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">25</text>
 <circle cx="164.31034482758622" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="164.31034482758622" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">25</text>
+<text x="164.31034482758622" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">26</text>
 <circle cx="189.13793103448276" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="189.13793103448276" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">26</text>
+<text x="189.13793103448276" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">27</text>
 <circle cx="213.9655172413793" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="213.9655172413793" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">27</text>
+<text x="213.9655172413793" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">28</text>
 <circle cx="238.79310344827587" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="238.79310344827587" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">28</text>
+<text x="238.79310344827587" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">29</text>
 <circle cx="263.62068965517244" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="263.62068965517244" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">29</text>
+<text x="263.62068965517244" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">30</text>
 <circle cx="288.44827586206895" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="288.44827586206895" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">30</text>
+<text x="288.44827586206895" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">1</text>
 <circle cx="313.2758620689655" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="313.2758620689655" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">1</text>
+<text x="313.2758620689655" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">2</text>
 <circle cx="338.1034482758621" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="338.1034482758621" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">2</text>
+<text x="338.1034482758621" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">3</text>
 <circle cx="362.9310344827586" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="362.9310344827586" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">3</text>
+<text x="362.9310344827586" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">4</text>
 <circle cx="387.7586206896552" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="387.7586206896552" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">4</text>
+<text x="387.7586206896552" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">5</text>
 <circle cx="412.58620689655174" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="412.58620689655174" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">5</text>
+<text x="412.58620689655174" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">6</text>
 <circle cx="437.41379310344826" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="437.41379310344826" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">6</text>
+<text x="437.41379310344826" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">7</text>
 <circle cx="462.2413793103448" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="462.2413793103448" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">7</text>
+<text x="462.2413793103448" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">8</text>
 <circle cx="487.0689655172414" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="487.0689655172414" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">8</text>
+<text x="487.0689655172414" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">9</text>
 <circle cx="511.8965517241379" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="511.8965517241379" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">9</text>
+<text x="511.8965517241379" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">10</text>
 <circle cx="536.7241379310344" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="536.7241379310344" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">10</text>
+<text x="536.7241379310344" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">11</text>
 <circle cx="561.551724137931" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="561.551724137931" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">11</text>
+<text x="561.551724137931" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">12</text>
 <circle cx="586.3793103448276" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="586.3793103448276" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">12</text>
+<text x="586.3793103448276" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">13</text>
 <circle cx="611.2068965517242" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="611.2068965517242" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">13</text>
+<text x="611.2068965517242" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">14</text>
 <circle cx="636.0344827586207" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="636.0344827586207" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">14</text>
+<text x="636.0344827586207" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">15</text>
 <circle cx="660.8620689655172" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="660.8620689655172" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">15</text>
+<text x="660.8620689655172" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">16</text>
 <circle cx="685.6896551724138" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="685.6896551724138" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">16</text>
+<text x="685.6896551724138" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">17</text>
 <circle cx="710.5172413793103" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="710.5172413793103" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">17</text>
+<text x="710.5172413793103" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">18</text>
 <circle cx="735.3448275862069" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="735.3448275862069" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">18</text>
+<text x="735.3448275862069" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">19</text>
 <circle cx="760.1724137931035" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="760.1724137931035" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">19</text>
+<text x="760.1724137931035" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">20</text>
 <circle cx="785" cy="200" r="2" fill="#38BDF8" opacity="0.5" />
-<text x="785" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">20</text>
+<text x="785" y="216" class="font-mono axis-label-daily" text-anchor="middle" font-size="8.5">21</text>
 
 
   <!-- Smooth Neon Line -->
-  <path d="M 65 158 L 89.82758620689656 158 L 114.65517241379311 158 L 139.48275862068965 172 L 164.31034482758622 172 L 189.13793103448276 172 L 213.9655172413793 172 L 238.79310344827587 158 L 263.62068965517244 158 L 288.44827586206895 186 L 313.2758620689655 186 L 338.1034482758621 186 L 362.9310344827586 186 L 387.7586206896552 172 L 412.58620689655174 144 L 437.41379310344826 130 L 462.2413793103448 186 L 487.0689655172414 172 L 511.8965517241379 130 L 536.7241379310344 186 L 561.551724137931 186 L 586.3793103448276 172 L 611.2068965517242 186 L 636.0344827586207 144 L 660.8620689655172 186 L 685.6896551724138 158 L 710.5172413793103 60 L 735.3448275862069 158 L 760.1724137931035 144 L 785 158" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" filter="url(#lineGlow)" />
+  <path d="M 65 158 L 89.82758620689656 158 L 114.65517241379311 172 L 139.48275862068965 172 L 164.31034482758622 172 L 189.13793103448276 172 L 213.9655172413793 158 L 238.79310344827587 158 L 263.62068965517244 186 L 288.44827586206895 186 L 313.2758620689655 186 L 338.1034482758621 186 L 362.9310344827586 172 L 387.7586206896552 144 L 412.58620689655174 130 L 437.41379310344826 186 L 462.2413793103448 172 L 487.0689655172414 130 L 511.8965517241379 186 L 536.7241379310344 186 L 561.551724137931 172 L 586.3793103448276 186 L 611.2068965517242 144 L 636.0344827586207 186 L 660.8620689655172 158 L 685.6896551724138 60 L 710.5172413793103 158 L 735.3448275862069 144 L 760.1724137931035 144 L 785 200" fill="none" stroke="url(#lineGrad)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" filter="url(#lineGlow)" />
 
   <!-- Constellation Dots -->
   <circle cx="65" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
 <circle cx="89.82758620689656" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
-<circle cx="114.65517241379311" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="114.65517241379311" cy="172" r="3.5" fill="#0ea5e9"  />
 <circle cx="139.48275862068965" cy="172" r="3.5" fill="#0ea5e9"  />
 <circle cx="164.31034482758622" cy="172" r="3.5" fill="#0ea5e9"  />
 <circle cx="189.13793103448276" cy="172" r="3.5" fill="#0ea5e9"  />
-<circle cx="213.9655172413793" cy="172" r="3.5" fill="#0ea5e9"  />
+<circle cx="213.9655172413793" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
 <circle cx="238.79310344827587" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
-<circle cx="263.62068965517244" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="263.62068965517244" cy="186" r="3.5" fill="#0ea5e9"  />
 <circle cx="288.44827586206895" cy="186" r="3.5" fill="#0ea5e9"  />
 <circle cx="313.2758620689655" cy="186" r="3.5" fill="#0ea5e9"  />
 <circle cx="338.1034482758621" cy="186" r="3.5" fill="#0ea5e9"  />
-<circle cx="362.9310344827586" cy="186" r="3.5" fill="#0ea5e9"  />
-<circle cx="387.7586206896552" cy="172" r="3.5" fill="#0ea5e9"  />
-<circle cx="412.58620689655174" cy="144" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
-<circle cx="437.41379310344826" cy="130" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
-<circle cx="462.2413793103448" cy="186" r="3.5" fill="#0ea5e9"  />
-<circle cx="487.0689655172414" cy="172" r="3.5" fill="#0ea5e9"  />
-<circle cx="511.8965517241379" cy="130" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="362.9310344827586" cy="172" r="3.5" fill="#0ea5e9"  />
+<circle cx="387.7586206896552" cy="144" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="412.58620689655174" cy="130" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="437.41379310344826" cy="186" r="3.5" fill="#0ea5e9"  />
+<circle cx="462.2413793103448" cy="172" r="3.5" fill="#0ea5e9"  />
+<circle cx="487.0689655172414" cy="130" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="511.8965517241379" cy="186" r="3.5" fill="#0ea5e9"  />
 <circle cx="536.7241379310344" cy="186" r="3.5" fill="#0ea5e9"  />
-<circle cx="561.551724137931" cy="186" r="3.5" fill="#0ea5e9"  />
-<circle cx="586.3793103448276" cy="172" r="3.5" fill="#0ea5e9"  />
-<circle cx="611.2068965517242" cy="186" r="3.5" fill="#0ea5e9"  />
-<circle cx="636.0344827586207" cy="144" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
-<circle cx="660.8620689655172" cy="186" r="3.5" fill="#0ea5e9"  />
-<circle cx="685.6896551724138" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
-<circle cx="710.5172413793103" cy="60" r="6" fill="#c084fc" filter="url(#dotGlowLarge)" />
-<circle cx="710.5172413793103" cy="60" r="10" fill="none" stroke="#c084fc" stroke-opacity="0.3" stroke-width="1"><animate attributeName="r" values="6;14;6" dur="3s" repeatCount="indefinite"/></circle>
-<circle cx="735.3448275862069" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="561.551724137931" cy="172" r="3.5" fill="#0ea5e9"  />
+<circle cx="586.3793103448276" cy="186" r="3.5" fill="#0ea5e9"  />
+<circle cx="611.2068965517242" cy="144" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="636.0344827586207" cy="186" r="3.5" fill="#0ea5e9"  />
+<circle cx="660.8620689655172" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="685.6896551724138" cy="60" r="6" fill="#c084fc" filter="url(#dotGlowLarge)" />
+<circle cx="685.6896551724138" cy="60" r="10" fill="none" stroke="#c084fc" stroke-opacity="0.3" stroke-width="1"><animate attributeName="r" values="6;14;6" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="710.5172413793103" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="735.3448275862069" cy="144" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
 <circle cx="760.1724137931035" cy="144" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
-<circle cx="785" cy="158" r="4.5" fill="#818cf8" filter="url(#dotGlow)" />
+<circle cx="785" cy="200" r="2.5" fill="#1E293B"  />
 
 </svg>
