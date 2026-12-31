@@ -10,20 +10,129 @@
   "linkedin": "https://www.linkedin.com/in/tanishq-mangal-7a2683254/",
   "portfolio": "https://tanishq-creates.netlify.app",
   "projects": [
-    {"repo": "pravaha", "title": "Pravaha", "lines": ["LLM serving engine with multi-agent swarm", "orchestration and an audit trail."]},
-    {"repo": "minigrad", "title": "miniGrad", "lines": ["Deep learning engine in pure NumPy with", "higher-order autograd and C99 export."]},
-    {"repo": "VaniFlow", "title": "VaaniFlow", "lines": ["Local-first dubbing workstation for English", "and 10 Indian languages."]},
-    {"repo": "applygenie-mcp", "title": "ApplyGenie MCP", "lines": ["Local-first MCP server that automates", "job search and applications."]},
-    {"repo": "Hyper-MCP", "title": "HyperMCP", "lines": ["MCP gateway with tool permissions and", "human-approved writes."]},
-    {"repo": "Axiorynth", "title": "Axiorynth", "lines": ["Rust chess engine and multiplayer platform", "with NNUE evaluation."]}
+    {
+      "repo": "pravaha",
+      "title": "Pravaha",
+      "lines": [
+        "LLM serving engine with multi-agent swarm",
+        "orchestration and an audit trail."
+      ]
+    },
+    {
+      "repo": "minigrad",
+      "title": "miniGrad",
+      "lines": [
+        "Deep learning engine in pure NumPy with",
+        "higher-order autograd and C99 export."
+      ]
+    },
+    {
+      "repo": "VaniFlow",
+      "title": "VaaniFlow",
+      "lines": [
+        "Local-first dubbing workstation for English",
+        "and 10 Indian languages."
+      ]
+    },
+    {
+      "repo": "applygenie-mcp",
+      "title": "ApplyGenie MCP",
+      "lines": [
+        "Local-first MCP server that automates",
+        "job search and applications."
+      ]
+    },
+    {
+      "repo": "Hyper-MCP",
+      "title": "HyperMCP",
+      "lines": [
+        "MCP gateway with tool permissions and",
+        "human-approved writes."
+      ]
+    },
+    {
+      "repo": "Axiorynth",
+      "title": "Axiorynth",
+      "lines": [
+        "Rust chess engine and multiplayer platform",
+        "with NNUE evaluation."
+      ]
+    }
   ],
-  "packages": ["minigrad-framework", "applygenie-mcp"],
-  "exclude_from_tables": ["superrdev-patch-exercise", "AI_Powered_traffic_management_system"],
+  "packages": [
+    "minigrad-framework",
+    "applygenie-mcp"
+  ],
+  "exclude_from_tables": [
+    "superrdev-patch-exercise",
+    "AI_Powered_traffic_management_system"
+  ],
   "stack": {
-    "Languages": ["Python", "TypeScript", "JavaScript", "Rust", "C++", "Go"],
-    "AI and ML": ["PyTorch", "HuggingFace", "LLM inference", "RAG", "MCP"],
-    "Backend": ["FastAPI", "Node.js", "Axum", "REST", "WebSockets"],
-    "Frontend": ["React", "Next.js", "Tailwind CSS"],
-    "Data and infra": ["PostgreSQL", "MongoDB", "Redis", "Docker", "Linux"]
-  }
+    "Languages": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "Rust",
+      "C++",
+      "Go"
+    ],
+    "AI and ML": [
+      "PyTorch",
+      "HuggingFace",
+      "LLM inference",
+      "RAG",
+      "MCP"
+    ],
+    "Backend": [
+      "FastAPI",
+      "Node.js",
+      "Axum",
+      "REST",
+      "WebSockets"
+    ],
+    "Frontend": [
+      "React",
+      "Next.js",
+      "Tailwind CSS"
+    ],
+    "Data and infra": [
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Docker",
+      "Linux"
+    ]
+  },
+  "builds": [
+    "I build LLM serving engines",
+    "I build gateways for AI agents",
+    "I build autograd from scratch",
+    "I build multilingual dubbing pipelines"
+  ],
+  "impact": [
+    {
+      "label": "Query performance",
+      "value": "95%",
+      "lines": [
+        "improvement, internship at",
+        "Jashma Infosoft, 2026"
+      ]
+    },
+    {
+      "label": "API latency",
+      "value": "64%",
+      "lines": [
+        "reduction, internship at",
+        "Avinya Biomedical, 2025"
+      ]
+    },
+    {
+      "label": "Availability",
+      "value": "Now",
+      "lines": [
+        "immediate joiner",
+        "open to remote and relocation"
+      ]
+    }
+  ]
 }

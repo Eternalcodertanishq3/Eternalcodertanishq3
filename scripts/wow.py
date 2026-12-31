@@ -26,21 +26,28 @@ def city(cfg, s, as_of):
     for i, (_, c) in enumerate(s["days"]):
         col, row = divmod(i + offset, 7)
         blocks.append((col + row, col, row, c))
-    b = [f'<circle cx="{(i * 137) % 900}" cy="{(i * 71) % 280}" r="{1 + i % 2 * .6}" fill="{INK}" class="s" style="animation-delay:-{i % 7}s"/>' for i in range(70)]
-    b += [t(36, 66, cfg["name"], 46, INK, 800), t(36, 94, cfg["title"], 17, CYAN, 600), t(36, 118, cfg["status"], 14, GOLD, 700)]
+    b = [f'<circle cx="{(i * 137) % 900}" cy="{(i * 71) % 310}" r="{1 + i % 2 * .6}" fill="{INK}" class="s" style="animation-delay:-{i % 7}s"/>' for i in range(70)]
+    b += [t(36, 66, cfg["name"], 46, INK, 800), t(36, 94, cfg["title"], 17, CYAN, 600), t(52, 118, cfg["status"], 14, GOLD, 700)]
     for i, (v, label) in enumerate([(f'{s["total"]:,}', "contributions"), (s["active"], "active days"), (s["current"], "day streak"), (s["best"][1], "best day")]):
         b += [t(864, 54 + i * 46, v, 30, GOLD, 800, "end"), t(864, 70 + i * 46, label, 11, DIM, 400, "end")]
     for _, col, row, c in sorted(blocks):
-        x, y = 100 + (col - row) * 12.6, 245 + (col + row) * 6.3
+        x, y = 100 + (col - row) * 12.6, 275 + (col + row) * 6.3
         h = 3 + (c / top) ** .55 * 105 if c else 2
         color = "#232A55" if not c else PINK if c / top > .5 else GOLD if c / top > .22 else CYAN
         b.append(f'<g class="r" style="animation-delay:{col * .025:.2f}s;transform-origin:{x:.0f}px {y + 6:.0f}px">'
                  f'<path d="M{x-12:.1f} {y-h:.1f}l12 6v{h:.1f}l-12-6z" fill="{shade(color, .55)}"/>'
                  f'<path d="M{x:.1f} {y-h+6:.1f}l12-6v{h:.1f}l-12 6z" fill="{shade(color, .38)}"/>'
                  f'<path d="M{x-12:.1f} {y-h:.1f}l12-6 12 6-12 6z" fill="{color}"/></g>')
-    b.append(t(36, 655, f"My year as a city: one building per day. As of {as_of}.", 12, DIM))
+    b.append(t(36, 685, f"My year as a city: one building per day. As of {as_of}.", 12, DIM))
     css = ".r{animation:r 1.1s cubic-bezier(.2,1.4,.4,1) backwards}@keyframes r{from{transform:scaleY(0)}}.s{animation:s 7s infinite}@keyframes s{50%{opacity:.15}}"
-    return wrap(675, "".join(b), css)
+    roles = cfg.get("builds", [])
+    for i, line in enumerate(roles):   # one line at a time, cycling
+        b.append(f'<g class="w" style="animation-delay:{i * 3}s">{t(36, 148, line, 18, PINK, 700)}</g>')
+    n = max(len(roles), 1)
+    css += (f".w{{opacity:0;animation:w {n * 3}s infinite}}@keyframes w{{3%,{92 / n:.1f}%{{opacity:1}}{100 / n:.1f}%,100%{{opacity:0}}}}"
+            ".p{animation:p 1.6s ease-in-out infinite}@keyframes p{50%{opacity:.2}}")
+    b.append('<circle class="p" cx="41" cy="113" r="5" fill="#33D6A6"/>')
+    return wrap(705, "".join(b), css)
 
 def brain(s):
     """Really trains a small MLP with miniGrad on the weekly contribution curve."""

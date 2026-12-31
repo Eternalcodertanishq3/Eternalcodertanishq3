@@ -1,47 +1,43 @@
 <a href="{{portfolio}}">{{img:hero}}</a>
 
 <p align="center">
-<a href="{{portfolio}}"><b>Portfolio</b></a> &nbsp;|&nbsp; <a href="{{linkedin}}"><b>LinkedIn</b></a> &nbsp;|&nbsp; <a href="mailto:{{email}}"><b>Email</b></a>
+<a href="{{portfolio}}">{{btn:Portfolio}}</a>
+<a href="{{linkedin}}">{{btn:LinkedIn}}</a>
+<a href="mailto:{{email}}">{{btn:Email me}}</a>
 </p>
 
-<details>
-<summary><b>Hiring? Read this first (30 seconds)</b></summary>
+<p align="center"><b>{{title}}</b><br>{{status}} · {{location}} · {{email}}</p>
 
-- **Role:** {{title}}
-- **Availability:** {{status}}
-- **Location:** {{location}}
-- **Contact:** {{email}}
+{{h:At a glance}}
 
-</details>
+{{glance}}
 
-## My own engine, training on my own data
-
-{{img:brain}}
-
-{{img:telemetry}}
-
-## Flagship projects
+{{h:Selected work}}
 
 {{projects}}
 
-## A year of building
-
-{{img:activity}}
-{{img:rhythm}}
-
-## Latest commits
-
-{{commits}}
-
-## Recently pushed
-
-{{recent}}
-
-## Shipped packages and releases
+{{h:Shipped packages and releases}}
 
 {{shipped}}
 
-## How the pieces fit
+{{h:Engineering activity}}
+
+{{img:telemetry}}
+{{img:activity}}
+{{img:rhythm}}
+
+<details>
+<summary><b>Latest commits and recently pushed repositories</b></summary>
+
+{{commits}}
+
+{{recent}}
+
+</details>
+
+{{h:Built from first principles}}
+
+{{img:brain}}
 
 ```mermaid
 flowchart LR
@@ -52,14 +48,9 @@ flowchart LR
   P --> V[VaaniFlow<br/>speech pipeline]
 ```
 
-## Stack
+{{h:Experience}}
 
-{{img:stack}}
-{{img:languages}}
-
-## Experience
-
-| When | Role | What I did |
+| When | Role | Impact |
 |---|---|---|
 | Jan to Apr 2026 | Software Developer Intern, **Jashma Infosoft** | Built a store management system, fixed a database race condition, improved query performance by 95% |
 | Jun to Sep 2025 | Web Developer Intern, **Avinya Biomedical** | Reduced API latency by 64% |
@@ -69,15 +60,25 @@ flowchart LR
 
 **Hackathons:** India Tech Summit Innovate 2026 (Round 2), Flipkart GRiD 6.0 (participant)
 
-## Every public project
+{{h:Toolkit}}
+
+{{img:stack}}
+{{img:languages}}
 
 <details>
-<summary><b>Open the full index ({{repo_count}} repositories)</b></summary>
+<summary><b>All {{repo_count}} public repositories</b></summary>
 
 {{index}}
 
 </details>
 
+<details>
+<summary><b>For fun: my repositories as a living reef</b></summary>
+
+{{reef}}
+
+</details>
+
 ---
 
-<sub>Generated from the GitHub and PyPI APIs by <a href="scripts/build.py">scripts/build.py</a>, scheduled every 6 hours. If any core request fails, nothing is overwritten. Data as of {{as_of}}.</sub>
+<sub>Generated from GitHub and PyPI data by <a href="scripts/build.py">scripts/build.py</a>, scheduled every 6 hours. If a core request fails, nothing is overwritten. Data as of {{as_of}}.</sub>

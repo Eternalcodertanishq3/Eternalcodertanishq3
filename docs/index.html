@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tanishq's live reef</title>
+<style>body{margin:0;overflow:hidden;background:#03071E;color:#EAF6FF;font:15px system-ui}canvas{display:block;cursor:pointer;background:linear-gradient(#0B4F8A,#03071E)}
+header,aside{position:fixed;background:#03071Ecc;padding:14px 18px;border-radius:14px}header{top:12px;left:12px}aside{right:12px;bottom:12px;width:min(340px,80vw);max-height:60vh;overflow:auto}a{color:#7FE7FF}h1,h2{margin:0 0 6px;font-size:20px}</style>
+<canvas id="c"></canvas><header><h1>Tanishq Mangal's live reef</h1><div id="s">Asking GitHub…</div></header><aside id="p">Click a fish to see that repo. Click open water to feed them.</aside>
+<script>
+const U="Eternalcodertanishq3",API="https://api.github.com",COL={Python:"#FFD166",TypeScript:"#4CC9F0",Rust:"#FF7B54",JavaScript:"#F9F871",Go:"#64DFDF",Dart:"#C77DFF"};
+const c=document.getElementById("c"),g=c.getContext("2d"),panel=document.getElementById("p"),status=document.getElementById("s");
+let fish=[],food=[],hidden=[],W,H;
+const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight};size();onresize=size;
+const get=async u=>{const r=await fetch(API+u,{cache:"no-cache"});if(!r.ok)throw Error(r.status);return r.json()};
+const ago=d=>{const m=Math.round((Date.now()-new Date(d))/6e4);return m<60?m+" min ago":m<1440?Math.round(m/60)+" h ago":Math.round(m/1440)+" days ago"};
+const el=(tag,text,parent=panel)=>{const e=document.createElement(tag);e.textContent=text;parent.append(e);return e};
+async function load(){if(document.hidden&&fish.length)return;try{
+ try{hidden=(await(await fetch(`https://raw.githubusercontent.com/${U}/${U}/main/profile.json`)).json()).exclude_from_tables||[]}catch(e){}
+ const repos=(await get(`/users/${U}/repos?per_page=100&sort=pushed`)).filter(r=>!r.fork&&r.name!==U&&!hidden.includes(r.name));
+ fish=repos.map(r=>{const old=fish.find(f=>f.r.name===r.name);return Object.assign(old||{x:Math.random()*W,y:100+Math.random()*(H-200),d:Math.random()<.5?-1:1},{r,s:Math.min(12+Math.sqrt(r.size)/6,44),v:.4+2/(1+(Date.now()-new Date(r.pushed_at))/864e6)})});
+ status.textContent=`${repos.length} public repos. Latest push: ${repos[0].name}, ${ago(repos[0].pushed_at)}. Checked ${new Date().toLocaleTimeString()}.`;
+}catch(e){status.textContent=(fish.length?"Refresh failed, showing the last check. ":"GitHub isn't answering. Shared Wi-Fi can use up its hourly limit. No data shown. ")+"Retrying in 5 min."}}
+async function show(f){const r=f.r;panel.textContent="";el("h2",r.name);el("p",r.description||"No description.");el("p",`${r.language||"Mixed"}, ${r.stargazers_count} stars, pushed ${ago(r.pushed_at)}`);
+ const a=el("a","Open on GitHub");a.href=r.html_url;a.target="_blank";const list=el("ul","");
+ try{for(const x of await get(`/repos/${U}/${r.name}/commits?per_page=5`))if(list.isConnected)el("li",x.commit.message.split("\n")[0],list)}catch(e){el("li","Commits unavailable right now.",list)}}
+c.onclick=e=>{const hit=fish.find(f=>Math.hypot(f.x-e.clientX,f.y-e.clientY)<f.s+10);hit?show(hit):food.push({x:e.clientX,y:e.clientY})};
+function draw(t){g.clearRect(0,0,W,H);
+ g.strokeStyle="#BDE8FF55";for(let i=0;i<40;i++){g.beginPath();g.arc(i*97%W,H-(t/(18+i%9)+i*83)%H,2+i%4,0,7);g.stroke()}
+ g.fillStyle="#FFD166";food.forEach(p=>{p.y+=.7;g.fillRect(p.x,p.y,5,5)});food=food.filter(p=>p.y<H);
+ for(const f of fish){const near=q=>Math.hypot(q.x-f.x,q.y-f.y),p=food.reduce((a,q)=>!a||near(q)<near(a)?q:a,null);if(p){const dx=p.x-f.x,dy=p.y-f.y,n=Math.hypot(dx,dy)||1;f.d=dx<0?-1:1;f.x+=dx/n*2.5;f.y+=dy/n*2.5;if(n<f.s)food.splice(food.indexOf(p),1)}else{f.x+=f.d*f.v;f.y+=Math.sin(t/600+f.s)*.4;if(f.x>W+60)f.d=-1;if(f.x<-60)f.d=1}
+  const s=f.s,w=Math.sin(t/120+s)*s*.2;g.save();g.translate(f.x,f.y);g.scale(f.d,1);g.fillStyle=g.shadowColor=COL[f.r.language]||"#B8C0FF";g.shadowBlur=16;
+  g.beginPath();g.ellipse(0,0,s,s*.52,0,0,7);g.fill();g.beginPath();g.moveTo(-s*.8,0);g.lineTo(-s*1.5,-s*.55+w);g.lineTo(-s*1.5,s*.55+w);g.fill();
+  g.shadowBlur=0;g.fillStyle="#03071E";g.beginPath();g.arc(s*.55,-s*.1,s*.11,0,7);g.fill();g.restore();g.fillStyle="#EAF6FF";g.textAlign="center";g.fillText(f.r.name,f.x,f.y+s+10)}
+ requestAnimationFrame(draw)}
+load();setInterval(load,3e5);requestAnimationFrame(draw);
+</script>

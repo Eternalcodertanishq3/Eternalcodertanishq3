@@ -4,7 +4,7 @@ import json, os, re, sys, time, urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
-import wow
+import wow, reef, ui
 
 ROOT = Path(__file__).resolve().parent.parent
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -134,7 +134,7 @@ THEMES = {
     "light": dict(bg="#FFFFFF", ink="#12162B", muted="#5A627D", line="#D9DEEE", blue="#2F46E0",
                   coral="#D9481F", mint="#087F5B", amber="#B87D00",
                   heat=["#EBEEF7", "#BFC8FA", "#8796F3", "#4F63E8", "#2130A8"]),
-    "dark": dict(bg="#101426", ink="#EEF1FF", muted="#9AA3C0", line="#2A3154", blue="#7D91FF",
+    "dark": dict(bg="#070A1F", ink="#EEF1FF", muted="#9AA3C0", line="#2A3154", blue="#7D91FF",
                  coral="#FF7A59", mint="#33D6A6", amber="#FFC247",
                  heat=["#1D2340", "#2C3880", "#4355BE", "#6C83FF", "#B4C0FF"]),
 }
@@ -245,6 +245,8 @@ def project(t, p, r, color):
     b += [text(24, 150, meta, 13, t["ink"], 700), text(24, 170, f'Last push {nice(r["pushed"])}', 12, t["muted"])]
     if r["ci"]:
         b.append(text(416, 62, f'CI {r["ci"]}', 13, t["mint"] if r["ci"] == "passing" else t["coral"], 700, "end"))
+    b.append(f'<rect x="1.5" y="1.5" width="437" height="187" rx="13" fill="none" stroke="{color}" stroke-width="3" pathLength="100" '
+             'stroke-dasharray="18 82"><animate attributeName="stroke-dashoffset" from="100" to="0" dur="7s" repeatCount="indefinite"/></rect>')
     return svg(440, 190, "".join(b), f'{p["title"]}: {" ".join(p["lines"])}', t["bg"], t["line"])
 
 # ---------------- page ----------------
@@ -279,6 +281,9 @@ def build(cfg, data, today, root=ROOT):
     commits_all, lines = data.get("history") or wow.history(repos, cfg["user"])
     files["hero.svg"] = wow.city(cfg, s, nice(today))
     files["brain.svg"] = wow.brain(s)
+    hidden = set(cfg.get("exclude_from_tables", []))
+    files["reef.svg"] = reef.hero(cfg, s, [r for r in repos if r["name"] not in hidden],
+                                  wow.Counter(c[0] for c in commits_all), today, nice(today))
     files["telemetry.svg"] = wow.telemetry(commits_all, lines, IST)
     themed("activity", lambda t: activity(t, s, data["totals"]))
     themed("rhythm", lambda t: rhythm(t, s))
@@ -317,11 +322,29 @@ def build(cfg, data, today, root=ROOT):
                    cell(r["desc"], 90), r["lang"] or ""] for r in repos], "Nothing yet."),
         "repo_count": str(len(repos)), "as_of": nice(today),
     })
+    live = f'https://{cfg["user"].lower()}.github.io/{cfg["user"]}/'
+    try:   # link the live page only when GitHub Pages really serves it
+        urllib.request.urlopen(live, timeout=15).close()
+    except Exception:
+        live = None
+    img = f'<img src="{raw}/reef.svg" width="100%" alt="Animated reef of my repositories">'
+    values["reef"] = f'<a href="{live}">{img}</a>\n\n**[Click to play with the live version]({live})**' if live else img
     page = (root / "README.template.md").read_text(encoding="utf-8")
     page = page.replace("{{img:brain}}", f'<img src="{raw}/brain.svg" width="100%" alt="Neural net trained with miniGrad on my contributions">')
     page = page.replace("{{img:telemetry}}", f'<img src="{raw}/telemetry.svg" width="100%" alt="All-time commit telemetry">')
     page = re.sub(r"\{\{img:(\w+)\}\}", lambda m: (f'<img src="{raw}/hero.svg" width="100%" alt="{escape(cfg["name"])}, {escape(cfg["title"])}">'
                   if m[1] == "hero" else picture(m[1], m[1].title()) if f"{m[1]}-light.svg" in files else ""), page)
+    files["glance.svg"] = ui.glance(cfg.get("impact", []), s, len(commits_all), len(repos), data["packages"])
+    values["glance"] = f'<img src="{raw}/glance.svg" width="100%" alt="Summary of shipped work, activity and internship impact">'
+
+    def asset(m):
+        kind, label = m[1], m[2]
+        name = f'{kind}-{re.sub(r"[^a-z0-9]+", "-", label.lower())}.svg'
+        files[name] = ui.header(label) if kind == "h" else ui.button(label)
+        width = "100%" if kind == "h" else "180"
+        return f'<img src="{raw}/{name}" width="{width}" alt="{escape(label)}">'
+
+    page = re.sub(r"\{\{(h|btn):([^}]+)\}\}", asset, page)
     page = re.sub(r"\{\{(\w+)\}\}", lambda m: values[m[1]], page)
 
     # write only after everything above succeeded
