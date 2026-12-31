@@ -1,86 +1,126 @@
-<div align="center">
-
-<!-- COCKPIT SPACE DASHBOARD - UNIFIED GRID (SPACIOUS LAYOUT) -->
+<a href="https://tanishq-creates.netlify.app"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/hero.svg" width="100%" alt="Tanishq Mangal, Full stack developer, AI agent and backend systems engineer"></a>
 
 <p align="center">
-  <img src="https://eternalcodertanishq3.vercel.app/api/banner" width="100%" alt="Space HUD Banner" />
+<a href="https://tanishq-creates.netlify.app"><b>Portfolio</b></a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/tanishq-mangal-7a2683254/"><b>LinkedIn</b></a> &nbsp;|&nbsp; <a href="mailto:tanishqmangal3@gmail.com"><b>Email</b></a>
 </p>
 
-<!-- Elevated Tech Arsenal section under the Hero Banner -->
-<div align="center" style="margin: 20px 0; padding: 25px; background-color: #070D1E; border: 1px solid #1E293B; border-radius: 12px;">
-  <div style="margin-bottom: 16px;">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,cpp,rust,go,react,nextjs,tailwind,nodejs&amp;perline=10" alt="Tech Stack" style="max-width: 100%; height: auto;"/>
-  </div>
-  <div>
-    <img src="https://skillicons.dev/icons?i=fastapi,firebase,postgres,mongodb,docker,redis,pytorch,git,linux,vscode&amp;perline=10" alt="Tech Stack 2" style="max-width: 100%; height: auto;"/>
-  </div>
-  <p style="margin: 15px 0 0 0; font-size: 13px; color: #64748B; font-style: italic; font-family: ui-monospace, monospace;">Orchestrating production-grade tools across the cosmic software stack</p>
-</div>
+<details>
+<summary><b>Hiring? Read this first (30 seconds)</b></summary>
+
+- **Role:** Full stack developer, AI agent and backend systems engineer
+- **Availability:** Open to work, immediate joiner
+- **Location:** India, open to remote and relocation
+- **Contact:** tanishqmangal3@gmail.com
+
+</details>
+
+## My own engine, training on my own data
+
+<img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/brain.svg" width="100%" alt="Neural net trained with miniGrad on my contributions">
+
+<img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/telemetry.svg" width="100%" alt="All-time commit telemetry">
+
+## Flagship projects
 
 <p align="center">
-  <img src="https://eternalcodertanishq3.vercel.app/api/graph" width="100%" alt="Contribution Graph" />
+<a href="https://github.com/Eternalcodertanishq3/pravaha"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-pravaha-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-pravaha-light.svg" width="49%" alt="Pravaha"></picture></a>
+<a href="https://github.com/Eternalcodertanishq3/minigrad"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-minigrad-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-minigrad-light.svg" width="49%" alt="miniGrad"></picture></a>
+<a href="https://github.com/Eternalcodertanishq3/VaniFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-vaniflow-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-vaniflow-light.svg" width="49%" alt="VaaniFlow"></picture></a>
+<a href="https://github.com/Eternalcodertanishq3/applygenie-mcp"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-applygenie-mcp-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-applygenie-mcp-light.svg" width="49%" alt="ApplyGenie MCP"></picture></a>
+<a href="https://github.com/Eternalcodertanishq3/Hyper-MCP"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-hyper-mcp-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-hyper-mcp-light.svg" width="49%" alt="HyperMCP"></picture></a>
+<a href="https://github.com/Eternalcodertanishq3/Axiorynth"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-axiorynth-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/project-axiorynth-light.svg" width="49%" alt="Axiorynth"></picture></a>
 </p>
 
-<p align="center">
-  <img src="https://eternalcodertanishq3.vercel.app/api/streak" width="49.5%" alt="Contribution Streaks" />
-  <img src="https://eternalcodertanishq3.vercel.app/api/galaxy" width="49.5%" alt="Language Distribution" />
-</p>
+## A year of building
 
-<p align="center">
-  <img src="https://eternalcodertanishq3.vercel.app/api/stats" width="100%" alt="GitHub Profile Statistics" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/activity-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/activity-light.svg" width="100%" alt="Activity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/rhythm-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/rhythm-light.svg" width="100%" alt="Rhythm"></picture>
 
-</div>
+## Latest commits
 
-<br/>
+| Date | Repository | Commit |
+|---|---|---|
+| 31 Dec 2026 | minigrad | [build: migrate to SPDX license string and license-files in pyproject.toml](https://github.com/Eternalcodertanishq3/minigrad/commit/21b898bc44285be792afd7ad490d740a160951a4) |
+| 31 Dec 2026 | minigrad | [docs: redesign README with banner hero, clear architecture, C99 sizing, and ver…](https://github.com/Eternalcodertanishq3/minigrad/commit/ca5c5ddb804a9ee400629a8f73b629d2dea9e36e) |
+| 31 Dec 2026 | minigrad | [release: v1.5.0 - full deep-audit remediation, 9 re-audit edge fixes, and CI/do…](https://github.com/Eternalcodertanishq3/minigrad/commit/9701ee06ec98ba1d4afa9adf3cbdf5bfe8a64f53) |
+| 27 Dec 2026 | VaniFlow | [Merge pull request #5 from Eternalcodertanishq3/docs/readme-honest-scope](https://github.com/Eternalcodertanishq3/VaniFlow/commit/0b123ae81dcc07c771e9a3167869255e99eb3474) |
+| 27 Dec 2026 | VaniFlow | [Merge pull request #4 from Eternalcodertanishq3/feat/bench-and-animated-readme](https://github.com/Eternalcodertanishq3/VaniFlow/commit/26c3417aabffe2533e6a5431fc76c7b92742a0a2) |
+| 25 Dec 2026 | VaniFlow | [Merge pull request #3 from Eternalcodertanishq3/feat/phase-9-crypto-provenance](https://github.com/Eternalcodertanishq3/VaniFlow/commit/a94b325308355e522ed5b85760a6095f1a84af87) |
+| 1 Jun 2026 | Axiorynth | [Change Rust version badge to 2026](https://github.com/Eternalcodertanishq3/Axiorynth/commit/d5e9ac618ba96a7d86b8e6013b00fc0affe48663) |
+
+## Recently pushed
+
+| Repository | Language | Last push |
+|---|---|---|
+| [minigrad](https://github.com/Eternalcodertanishq3/minigrad) | Python | 31 Dec 2026 |
+| [VaniFlow](https://github.com/Eternalcodertanishq3/VaniFlow) | Python | 31 Dec 2026 |
+| [applygenie-mcp](https://github.com/Eternalcodertanishq3/applygenie-mcp) | Python | 17 Dec 2026 |
+| [Advanced-Gym-Portal](https://github.com/Eternalcodertanishq3/Advanced-Gym-Portal) | TypeScript | 29 Nov 2026 |
+| [Hyper-MCP](https://github.com/Eternalcodertanishq3/Hyper-MCP) | TypeScript | 30 Oct 2026 |
+
+## Shipped packages and releases
+
+| Type | Name | Version | Published |
+|---|---|---|---|
+| PyPI | [minigrad-framework](https://pypi.org/project/minigrad-framework/) | 1.5.0 | 31 Dec 2026 |
+| PyPI | [applygenie-mcp](https://pypi.org/project/applygenie-mcp/) | 0.4.0 | 17 Dec 2026 |
+
+## How the pieces fit
+
+```mermaid
+flowchart LR
+  A[AI agents] --> G[HyperMCP<br/>tool gateway]
+  G --> T[ApplyGenie MCP<br/>real-world tools]
+  A --> P[Pravaha<br/>model serving]
+  P --> M[miniGrad<br/>first-principles ML]
+  P --> V[VaaniFlow<br/>speech pipeline]
+```
+
+## Stack
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/stack-dark.svg"><img src="https://raw.githubusercontent.com/Eternalcodertanishq3/Eternalcodertanishq3/main/assets/stack-light.svg" width="100%" alt="Stack"></picture>
+
+
+## Experience
+
+| When | Role | What I did |
+|---|---|---|
+| Jan to Apr 2026 | Software Developer Intern, **Jashma Infosoft** | Built a store management system, fixed a database race condition, improved query performance by 95% |
+| Jun to Sep 2025 | Web Developer Intern, **Avinya Biomedical** | Reduced API latency by 64% |
+| Graduated May 2026 | B.Tech Computer Science, **Parul University** | Vadodara |
+
+**Certifications:** AWS Cloud Practitioner, Postman Student Expert, freeCodeCamp Back End Development and APIs
+
+**Hackathons:** India Tech Summit Innovate 2026 (Round 2), Flipkart GRiD 6.0 (participant)
+
+## Every public project
+
+<details>
+<summary><b>Open the full index (18 repositories)</b></summary>
+
+| Repository | About | Language |
+|---|---|---|
+| [minigrad](https://github.com/Eternalcodertanishq3/minigrad) | A deep learning framework built from scratch in Python &amp; NumPy. Features a dynamic autogr… | Python |
+| [VaniFlow](https://github.com/Eternalcodertanishq3/VaniFlow) | A multilingual audio dubbing pipeline. | Python |
+| [applygenie-mcp](https://github.com/Eternalcodertanishq3/applygenie-mcp) | 🧞‍♂️ AI-powered Model Context Protocol (MCP) server for autonomous desktop control, intel… | Python |
+| [Advanced-Gym-Portal](https://github.com/Eternalcodertanishq3/Advanced-Gym-Portal) | A gym Portal to manage Multiple GYMs | TypeScript |
+| [Hyper-MCP](https://github.com/Eternalcodertanishq3/Hyper-MCP) | Local Model Context Protocol (MCP) gateway with tool discovery, schema locks, secret scru… | TypeScript |
+| [superrdev-patch-exercise](https://github.com/Eternalcodertanishq3/superrdev-patch-exercise) | superrdev-patch-exercise assesement | JavaScript |
+| [Axiorynth](https://github.com/Eternalcodertanishq3/Axiorynth) | A math-first, traceable Rust chess engine built to grow from correct rules into serious r… | Rust |
+| [ZARA-Zenith-Autonomous-Reasoning-Assistant.](https://github.com/Eternalcodertanishq3/ZARA-Zenith-Autonomous-Reasoning-Assistant.) | ZARA: Zenith Autonomous Reasoning Assistant. A sovereign digital consciousness powered by… | Python |
+| [Semantic-6G](https://github.com/Eternalcodertanishq3/Semantic-6G) | Semantic 6G: An AI-powered Joint Source-Channel Coding (JSCC) system for transmitting ima… | Python |
+| [pravaha](https://github.com/Eternalcodertanishq3/pravaha) | Enterprise High-Performance LLM Serving &amp; Swarm Orchestration Engine | Python |
+| [Project-AEGIS](https://github.com/Eternalcodertanishq3/Project-AEGIS) | Project AEGIS — Adaptive Survival Computer Knowledge, communication, and AI that run on w… | Go |
+| [Project-Sudarshan](https://github.com/Eternalcodertanishq3/Project-Sudarshan) | Project Sudarshan is a deterministic, air-gapped edge-computing node that acts as an auto… | Python |
+| [NicheSphere](https://github.com/Eternalcodertanishq3/NicheSphere) | discover micro-community events worldwide — anime meetups, indie gaming tournaments, tea… | Dart |
+| [t4flash](https://github.com/Eternalcodertanishq3/t4flash) | Distributed edge-AI traffic management system with Vision Shield, Geometry Engine, Consen… | Python |
+| [lumina-rag](https://github.com/Eternalcodertanishq3/lumina-rag) | 🧠 Production-ready RAG application with Gemini embeddings, FlashRank reranking, and pgvec… | TypeScript |
+| [Productr](https://github.com/Eternalcodertanishq3/Productr) | Advanced MERN Stack Application featuring a pixel-perfect Dashboard, Real-time Stock Anal… | JavaScript |
+| [ghost-protocol](https://github.com/Eternalcodertanishq3/ghost-protocol) | Privacy-Preserving Federated Learning for Healthcare. 100% Real Cryptography (Paillier HE… | Python |
+| [AI\_Powered\_traffic\_management\_system](https://github.com/Eternalcodertanishq3/AI_Powered_traffic_management_system) |  |  |
+
+</details>
 
 ---
 
-<br/>
-
-## 🔴 Currently Building — *live from GitHub*
-
-<!--START_SECTION:currently-building-->
-<p align="center"><a href="https://github.com/Eternalcodertanishq3/VaniFlow" target="_blank"><img src="https://eternalcodertanishq3.vercel.app/api/building?index=0" width="48.5%" alt="VaniFlow" /></a>&nbsp;&nbsp;<a href="https://github.com/Eternalcodertanishq3/applygenie-mcp" target="_blank"><img src="https://eternalcodertanishq3.vercel.app/api/building?index=1" width="48.5%" alt="applygenie-mcp" /></a></p>
-<p align="center"><a href="https://github.com/Eternalcodertanishq3/Advanced-Gym-Portal" target="_blank"><img src="https://eternalcodertanishq3.vercel.app/api/building?index=2" width="48.5%" alt="Advanced-Gym-Portal" /></a></p>
-<!--END_SECTION:currently-building-->
-
-<br/>
-
----
-
-## ✦ Flagship Projects
-
-<p align="center"><a href="https://github.com/Eternalcodertanishq3/Pravaha" target="_blank"><img src="assets/project-flagship-1.svg" width="64%" alt="Pravaha" /></a>&nbsp;&nbsp;<a href="https://github.com/Eternalcodertanishq3/miniGrad" target="_blank"><img src="assets/project-flagship-2.svg" width="32%" alt="miniGrad" /></a></p>
-<p align="center"><a href="https://github.com/Eternalcodertanishq3/Axiorynth" target="_blank"><img src="assets/project-flagship-3.svg" width="97%" alt="Axiorynth" /></a></p>
-
-<br/>
-
----
-
-## ✦ Connect & Collaborate
-
-<div align="center" style="padding: 20px 0;">
-
-<a href="https://tanishq-creates.netlify.app" target="_blank" style="text-decoration: none; margin: 0 6px;">
-  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=firefox&logoColor=FF7139" alt="Portfolio"/>
-</a>
-<a href="mailto:tanishqmangal3@gmail.com" style="text-decoration: none; margin: 0 6px;">
-  <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Email"/>
-</a>
-<a href="https://www.linkedin.com/in/tanishq-mangal-7a2683254/" target="_blank" style="text-decoration: none; margin: 0 6px;">
-  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
-</a>
-<a href="https://twitter.com" target="_blank" style="text-decoration: none; margin: 0 6px;">
-  <img src="https://img.shields.io/badge/Twitter-0F172A?style=for-the-badge&logo=twitter&logoColor=38BDF8" alt="Twitter"/>
-</a>
-
-</div>
-
-<br/>
-
-<div align="center" style="padding: 20px; font-size: 13px; color: #64748B; font-family: ui-monospace, monospace;">
-  <sub>✨ "Writing code that feels like magic." ✨</sub>
-  <br/>
-  <sub>Last synced: 2026-12-31</sub>
-</div>
+<sub>Generated from the GitHub and PyPI APIs by <a href="scripts/build.py">scripts/build.py</a>, scheduled every 6 hours. If any core request fails, nothing is overwritten. Data as of 31 Dec 2026.</sub>
