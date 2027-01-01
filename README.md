@@ -126,4 +126,4 @@ flowchart LR
 
 ---
 
-<sub>Generated from GitHub and PyPI data by <a href="scripts/build.py">scripts/build.py</a>, scheduled every 6 hours. If a core request fails, nothing is overwritten. Data as of 1 Jan 2027.</sub>
+<sub>Generated from GitHub and PyPI data by <a href="scripts/build.py">scripts/build.py</a>, scheduled every 6 hours. If a core request fails, nothing is overwritten. Data as of 2 Jan 2027.</sub>
